@@ -7,8 +7,8 @@
 <hr/>
 <div>
   <div align='left'>
-    I am a Lead Software Engineer at Altrium (Pvt) Ltd with eight years of experience building enterprise software
-    across fintech, payments, capital markets, and AI-powered business applications.
+    I am a Lead Software Engineer with eight years of experience building enterprise software across fintech,
+    payments, capital markets, and AI-powered business applications, most recently at Altrium (Pvt) Ltd.
   </div>
   <br/>
   <div align='left'>
